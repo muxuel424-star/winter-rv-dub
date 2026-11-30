@@ -672,7 +672,7 @@
       </div>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#demo">▶ 观看第 2 集对比样片</a>
-        <a class="btn btn-ghost" href="#casting">🎙️ 进入角色声线挑选（13 款）</a>
+        <a class="btn btn-ghost" href="#casting">🎙️ 进入全剧角色选角（7 角色 · 22 款声线）</a>
       </div>
     </div>
   </header>
@@ -785,11 +785,11 @@
       },
       {
         id: "xiaoyue",
-        name: "小月",
-        enName: "Xiaoyue · 女配",
+        name: "沈婉月（小月）",
+        enName: "Shen Wanyue · 第2-3、9集邻居女配",
         tag: "冲突爆发型女声 · 3 选 1",
         avatar: "assets/img/portrait_xiaoyue.jpg",
-        bio: "脾气火爆、泼辣犀利的邻居女配，需要兼顾门外怒吼与撒娇告状的情绪切换。",
+        bio: "前期泼辣犀利找林冬麻烦、后期末世在地下车库落魄拿金饰换食物的邻居女配，需要兼顾强爆发与委屈反差。",
         enLine: "\"[furious] Open the door! Explain yourself right now! [upset] Babe, that punk delivery guy just hit on me!\"",
         cnLine: "试音台词：你给我开门！给我解释清楚！老公，这个死送快递的竟然调戏我！",
         options: [
@@ -801,7 +801,7 @@
       {
         id: "husband",
         name: "小月老公",
-        enName: "Neighbor Husband · 男配",
+        enName: "Neighbor Husband · 第2-3、9集男配",
         tag: "喜剧反差型男声 · 3 选 1",
         avatar: "assets/img/portrait_husband.jpg",
         bio: "先装狠放话、一见林冬瞬间秒怂结巴讨好，核心卖点是前后情绪反差。",
@@ -816,7 +816,7 @@
       {
         id: "system",
         name: "逆袭系统 AI",
-        enName: "Divine Choice System · 第1集起常驻",
+        enName: "Divine Choice System · 全剧常驻",
         tag: "全息系统精灵 · 3 选 1",
         avatar: "assets/img/portrait_system.jpg",
         bio: "每晚 0 点弹出三选一奖励的粉色全息 AI 精灵，贯穿全剧 10 集。",
@@ -827,6 +827,51 @@
           { code: "B", voiceName: "Lily",    voiceId: "pFZP5JQG7iQjIQuC4Bku", label: "优雅神秘女声",   desc: "丝滑细腻带点神秘魅惑感，贴合粉色全息精灵形象",   isDemo: false, file: "assets/audio/system_B_lily.mp3" },
           { code: "C", voiceName: "Matilda", voiceId: "XrExE9yKIg1WjnnlVkGX", label: "灵动明快助手",   desc: "明朗清晰、节奏轻快，更有系统陪伴互动感",         isDemo: false, file: "assets/audio/system_C_matilda.mp3" }
         ]
+      },
+      {
+        id: "yufei",
+        name: "赵雨菲",
+        enName: "Zhao Yufei · 第1集前女友",
+        tag: "冷漠现实前任 · 3 选 1",
+        avatar: "assets/img/portrait_yufei.jpg",
+        bio: "第 1 集考研上岸后狠心甩掉送快递男主的前女友，开篇强冲突核心人物。",
+        enLine: "\"[coldly] I got into grad school, Lin Dong. You're just a delivery guy. I know this sounds cruel, but we're over.\"",
+        cnLine: "试音台词：林冬，我已经考研上岸了。你只是个送快递的，我知道这样对你有些残忍，但我们分手吧。",
+        options: [
+          { code: "A", voiceName: "Charlotte", voiceId: "XB0fDUnXU5powFXDhCwa", label: "冷漠傲慢千金感", desc: "声线疏离高冷，自带居高临下的嫌弃与压迫感",     isDemo: false, file: "assets/audio/yufei_A_charlotte.mp3" },
+          { code: "B", voiceName: "Rachel",    voiceId: "21m00Tcm4TlvDq8ikWAM", label: "理性现实都市女", desc: "干脆冷静、几乎没有情绪波动，现实分手感极强",     isDemo: false, file: "assets/audio/yufei_B_rachel.mp3" },
+          { code: "C", voiceName: "Aria",      voiceId: "9BWtsMINqrJLrRacOk9x", label: "犀利尖刻前任风", desc: "语调带刺、更有短剧开篇拉仇恨的爽感张力",         isDemo: false, file: "assets/audio/yufei_C_aria.mp3" }
+        ]
+      },
+      {
+        id: "xiaohua",
+        name: "白羽绒服校花",
+        enName: "Campus Beauty · 第9集起登场女主",
+        tag: "高冷落难女神 · 3 选 1",
+        avatar: "assets/img/portrait_xiaohua.jpg",
+        bio: "第 9 集地下车库登场的 1 米 75 高颜值白羽绒服美女，拿奢侈品包包化妆品换生存物资。",
+        enLine: "\"[softly] Everything here is designer—luxury bags and cosmetics. Please, I just need some food and warm water.\"",
+        cnLine: "试音台词：这些都是名牌包包和化妆品……求你了，我只需要一点食物和热水。",
+        options: [
+          { code: "A", voiceName: "Lily",  voiceId: "pFZP5JQG7iQjIQuC4Bku", label: "清冷柔美气质型", desc: "丝滑温柔中带点高贵清冷，末世落难反差极有魅力",   isDemo: false, file: "assets/audio/xiaohua_A_lily.mp3" },
+          { code: "B", voiceName: "Aria",  voiceId: "9BWtsMINqrJLrRacOk9x", label: "精致傲娇校花感", desc: "清亮现代、带有一点倔强骄傲的青春校花气质",       isDemo: false, file: "assets/audio/xiaohua_B_aria.mp3" },
+          { code: "C", voiceName: "Sarah", voiceId: "EXAVITQu4vr4xnSDxMaL", label: "温婉知性女神风", desc: "自然耐听、情感细腻，适合后期长期女主感情线",     isDemo: false, file: "assets/audio/xiaohua_C_sarah.mp3" }
+        ]
+      },
+      {
+        id: "survivor",
+        name: "车库幸存者男配",
+        enName: "Garage Survivors · 第8-10集末世群像",
+        tag: "末世求生/反派配角 · 3 选 1",
+        avatar: "assets/img/portrait_survivor.jpg",
+        bio: "第 8～10 集地下车库疯狂以物易物（拿充电宝/中华烟换退烧药与食物）的末世幸存者代表声线。",
+        enLine: "\"[desperate] I've got a thirty-thousand power bank and a carton of top-shelf cigarettes! Who's got fever medicine or food?!\"",
+        cnLine: "试音台词：我有一个三万毫安的充电宝，还有一条华子！谁有退烧药或者吃的？！",
+        options: [
+          { code: "A", voiceName: "George", voiceId: "JBFqnCBsd6RMkjVDRZzb", label: "沙哑沧桑求生感", desc: "声音粗砺有颗粒感，末世压迫感与真实戏剧张力极强", isDemo: false, file: "assets/audio/survivor_A_george.mp3" },
+          { code: "B", voiceName: "Brian",  voiceId: "nPczCjzI2devNBz1zQrb", label: "厚实沉稳成年男", desc: "低沉厚实、稳重真实，适合车库大叔与后期反派配角", isDemo: false, file: "assets/audio/survivor_B_brian.mp3" },
+          { code: "C", voiceName: "Daniel", voiceId: "onwK4e9ZLuTAKqWW03F9", label: "急促锋利爆发型", desc: "情绪焦灼锋利，很适合混乱争抢物资的紧张场面",     isDemo: false, file: "assets/audio/survivor_C_daniel.mp3" }
+        ]
       }
     ];
 
@@ -835,7 +880,10 @@
       lindong: "A",
       xiaoyue: "A",
       husband: "A",
-      system: "A"
+      system: "A",
+      yufei: "A",
+      xiaohua: "A",
+      survivor: "A"
     };
 
     // Single shared audio controller so only 1 clip plays at a time
@@ -984,12 +1032,20 @@
     }
 
     function updateSummary() {
+      const shortNames = {
+        lindong: "林冬",
+        xiaoyue: "沈婉月",
+        husband: "老公",
+        system: "系统",
+        yufei: "赵雨菲",
+        xiaohua: "校花",
+        survivor: "幸存者"
+      };
       const parts = ROLES.map(role => {
         const code = selections[role.id];
-        const opt = role.options.find(o => o.code === code);
-        return `${role.name}：<strong>方案 ${code} (${opt.label})</strong>`;
+        return `${shortNames[role.id] || role.name}:<strong>${code}</strong>`;
       });
-      document.getElementById("summaryText").innerHTML = "当前已选 ｜ " + parts.join(" &nbsp;·&nbsp; ");
+      document.getElementById("summaryText").innerHTML = "已选(7角色) ｜ " + parts.join(" · ");
     }
 
     // Preference chips toggle
