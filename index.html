@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>《凛冬末世：开着房车到处浪》英文配音样片 &amp; 声线选角</title>
+  <style>
+    :root {
+      --bg: #080c14;
+      --bg-elev: #101725;
+      --bg-card: #131c2e;
+      --bg-card-hover: #18243b;
+      --border: rgba(148, 197, 255, 0.14);
+      --border-strong: rgba(56, 189, 248, 0.55);
+      --text: #eef4fc;
+      --text-muted: #93a6c2;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --gold: #f59e0b;
+      --gold-soft: rgba(245, 158, 11, 0.15);
+      --success: #34d399;
+      --radius: 16px;
+      --radius-sm: 10px;
+      --shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(1200px 600px at 85% -10%, rgba(56, 189, 248, 0.13), transparent 60%),
+        radial-gradient(900px 500px at 10% 15%, rgba(99, 102, 241, 0.10), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 112px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+      background: #070a11;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url("assets/img/hero_bg.jpg") center 25% / cover no-repeat;
+      opacity: 0.34;
+      filter: saturate(1.1) contrast(1.05);
+      transform: scale(1.03);
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(8, 12, 20, 0.55) 0%, rgba(8, 12, 20, 0.88) 70%, var(--bg) 100%);
+    }
+    .hero-inner {
+      position: relative;
+      padding: 52px 0 42px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 4.4vw, 42px);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+    }
+    .hero-sub {
+      font-size: clamp(14px, 2vw, 17px);
+      color: #c2d2e8;
+      max-width: 680px;
+      margin-bottom: 20px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+    .badge {
+      font-size: 12px;
+      color: #d6e4f7;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 5px 11px;
+      border-radius: 8px;
+      backdrop-filter: blur(8px);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 11px 20px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.18s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #2563eb);
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.35);
+    }
+    .btn-primary:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.12); }
+
+    /* Sections */
+    section {
+      padding: 40px 0 12px;
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .section-title {
+      font-size: clamp(20px, 3vw, 26px);
+      font-weight: 750;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-top: 4px;
+    }
+
+    /* Demo Video Card */
+    .panel {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .video-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .segmented {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      padding: 4px;
+      border-radius: 12px;
+      gap: 4px;
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .seg-btn.active {
+      background: linear-gradient(135deg, #0ea5e9, #2563eb);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.35);
+    }
+    .video-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .video-wrap video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      background: #000;
+    }
+    .video-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(8, 12, 20, 0.78);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #e0f2fe;
+      pointer-events: none;
+      backdrop-filter: blur(6px);
+    }
+
+    /* Before/After Slider */
+    .compare-card {
+      margin-top: 20px;
+    }
+    .compare-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .compare-head strong { color: var(--text); font-size: 14px; }
+    .compare-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      user-select: none;
+      touch-action: pan-y;
+      cursor: ew-resize;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: #000;
+    }
+    .compare-stage img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+    .compare-after-wrap {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      clip-path: inset(0 0 0 50%);
+    }
+    .compare-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background: #fff;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.8);
+      pointer-events: none;
+    }
+    .compare-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(8, 12, 20, 0.88);
+      border: 2px solid #fff;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.55);
+      pointer-events: none;
+    }
+    .compare-label {
+      position: absolute;
+      bottom: 12px;
+      padding: 4px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      background: rgba(8, 12, 20, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      pointer-events: none;
+    }
+    .compare-label.left { left: 12px; color: #fca5a5; }
+    .compare-label.right { right: 12px; color: #7dd3fc; }
+
+    /* Casting Roles */
+    .roles-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .role-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .role-header {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .role-avatar {
+      width: 76px;
+      height: 76px;
+      border-radius: 14px;
+      object-fit: cover;
+      border: 2px solid rgba(56, 189, 248, 0.35);
+      flex-shrink: 0;
+      background: #0b1220;
+    }
+    .role-meta { flex: 1; min-width: 0; }
+    .role-name-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .role-name { font-size: 19px; font-weight: 800; }
+    .role-en { font-size: 13px; color: var(--accent); font-weight: 600; }
+    .role-tag {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--gold-soft);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      font-weight: 600;
+    }
+    .role-bio {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .sample-script {
+      font-size: 12.5px;
+      color: #cbd9ec;
+      background: rgba(255, 255, 255, 0.04);
+      border-left: 3px solid var(--accent);
+      padding: 7px 10px;
+      border-radius: 0 8px 8px 0;
+    }
+    .sample-script span { display: block; color: var(--text-muted); font-size: 12px; margin-top: 2px; }
+
+    /* Voice Option Grid */
+    .voice-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+    .voice-card {
+      background: var(--bg-card);
+      border: 1.5px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: all 0.18s ease;
+      position: relative;
+    }
+    .voice-card:hover {
+      background: var(--bg-card-hover);
+      border-color: rgba(148, 197, 255, 0.26);
+    }
+    .voice-card.selected {
+      border-color: var(--accent);
+      background: linear-gradient(180deg, rgba(56, 189, 248, 0.12), rgba(19, 28, 46, 0.96));
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.35), 0 10px 26px rgba(14, 165, 233, 0.14);
+    }
+    .voice-card.playing {
+      border-color: var(--gold);
+    }
+    .voice-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .voice-code {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 750;
+    }
+    .code-pill {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: rgba(56, 189, 248, 0.18);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .voice-card.selected .code-pill {
+      background: var(--accent);
+      color: #04111d;
+    }
+    .demo-pill {
+      font-size: 10.5px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: rgba(52, 211, 153, 0.14);
+      color: #6ee7b7;
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .voice-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      min-height: 38px;
+    }
+
+    /* Inline Audio Player */
+    .player-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(0, 0, 0, 0.28);
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .play-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: none;
+      background: var(--accent);
+      color: #04111d;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      font-size: 13px;
+      font-weight: 900;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .play-btn:hover { transform: scale(1.06); }
+    .voice-card.playing .play-btn { background: var(--gold); }
+    .progress-wrap {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+    .progress-bar {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), #818cf8);
+      border-radius: 999px;
+      transition: width 0.08s linear;
+    }
+    .voice-card.playing .progress-fill {
+      background: linear-gradient(90deg, var(--gold), #fb7185);
+    }
+    .time-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .select-btn {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 650;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .select-btn:hover { background: rgba(255, 255, 255, 0.1); }
+    .voice-card.selected .select-btn {
+      background: var(--accent);
+      color: #04111d;
+      border-color: var(--accent);
+    }
+
+    /* Preferences / Notes */
+    .pref-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .chip {
+      font-size: 13px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: #c8d8ee;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #e0f2fe;
+      font-weight: 600;
+    }
+    .note-input {
+      width: 100%;
+      min-height: 76px;
+      resize: vertical;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.28);
+      color: var(--text);
+      padding: 12px 14px;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+    }
+    .note-input:focus { border-color: var(--accent); }
+
+    /* Sticky Bottom Bar */
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: rgba(10, 15, 25, 0.92);
+      border-top: 1px solid rgba(56, 189, 248, 0.25);
+      backdrop-filter: blur(16px);
+      padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    }
+    .sticky-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .summary-text {
+      font-size: 13px;
+      color: #cfe0f5;
+      line-height: 1.45;
+    }
+    .summary-text strong { color: var(--accent); }
+    .copy-btn {
+      background: linear-gradient(135deg, #38bdf8, #2563eb);
+      color: #fff;
+      border: none;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+      white-space: nowrap;
+      transition: transform 0.15s ease;
+    }
+    .copy-btn:active { transform: scale(0.97); }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-20px);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 100;
+      background: rgba(16, 185, 129, 0.96);
+      color: #032217;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      transition: all 0.22s ease;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 640px) {
+      .hero-inner { padding: 36px 0 30px; }
+      .role-header { align-items: flex-start; }
+      .role-avatar { width: 60px; height: 60px; }
+      .sticky-inner { flex-direction: column; align-items: stretch; }
+      .copy-btn { width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="eyebrow">❄️ English Localization &amp; Voice Casting Showcase</div>
+      <h1>《凛冬末世：开着房车到处浪》</h1>
+      <p class="hero-sub">Frozen Apocalypse RV · 英文出海配音第 2 集样片展示与全剧核心角色声线选角页。点击下方即可在线对比原片/英文成片，并直接试听勾选心仪声线。</p>
+      <div class="badges">
+        <span class="badge">🎬 第 2 集完整英文样片</span>
+        <span class="badge">✨ AI 无痕擦除中文硬字幕</span>
+        <span class="badge">🎧 保留原片全部音效 &amp; BGM</span>
+        <span class="badge">🎙️ ElevenLabs v3 多角色情绪配音</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#demo">▶ 观看第 2 集对比样片</a>
+        <a class="btn btn-ghost" href="#casting">🎙️ 进入角色声线挑选（13 款）</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Section 1: Episode 2 Demo & Before/After -->
+    <section id="demo">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🎬 第 2 集英文成品样片（支持一键对比原片）</h2>
+          <p class="section-desc">切换「英文成品版 / 中文原片」会自动保持当前播放进度，方便逐句核对节奏、情绪和音效保留效果。</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="video-toolbar">
+          <div class="segmented" role="tablist">
+            <button class="seg-btn active" id="btnEn" onclick="switchVideo('en')">🇺🇸 英文配音 + 英字成品</button>
+            <button class="seg-btn" id="btnCn" onclick="switchVideo('cn')">🇨🇳 中文原片（对比）</button>
+          </div>
+          <div class="video-hint">提示：切换版本时自动同步播放时间点</div>
+        </div>
+        <div class="video-wrap">
+          <video id="demoVideo" controls playsinline webkit-playsinline preload="metadata" poster="assets/img/compare_after.jpg">
+            <source src="assets/video/ep02_en_demo.mp4" type="video/mp4" />
+          </video>
+          <div class="video-tag" id="videoTag">🇺🇸 英文配音成品版 · Ep.02</div>
+        </div>
+
+        <div class="compare-card">
+          <div class="compare-head">
+            <strong>✨ 中文硬字幕无痕擦除对比（左右拖动滑块查看）</strong>
+            <span>左侧：原片中文硬字幕 ｜ 右侧：ProPainter 擦除 + 英文新字幕</span>
+          </div>
+          <div class="compare-stage" id="compareStage">
+            <img src="assets/img/compare_before.jpg" alt="原片中文硬字幕" />
+            <div class="compare-after-wrap" id="compareAfter">
+              <img src="assets/img/compare_after.jpg" alt="去除中文字幕并压制英文字幕" />
+            </div>
+            <div class="compare-divider" id="compareDivider"></div>
+            <div class="compare-handle" id="compareHandle">⇄</div>
+            <div class="compare-label left">原片中文硬字幕</div>
+            <div class="compare-label right">英文重制版</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Character Voice Casting -->
+    <section id="casting">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🎙️ 核心角色英文声线试听 &amp; 选角</h2>
+          <p class="section-desc">所有试音均使用本剧真实英文台词生成。点击 ▶ 即可试听，选中喜欢的方案后，在页面底部一键复制发回微信确认即可。</p>
+        </div>
+      </div>
+
+      <div class="roles-stack" id="rolesContainer"></div>
+    </section>
+
+    <!-- Section 3: Preferences & Notes -->
+    <section id="notes">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">📝 整体风格偏好与补充意见（可选）</h2>
+          <p class="section-desc">点击标签或在下方备注，会一并打包进复制的确认清单中。</p>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="pref-chips" id="prefChips">
+          <button type="button" class="chip active" data-val="偏 TikTok / ReelShort 强情绪抓耳风">🔥 偏 TikTok / ReelShort 强情绪抓耳风</button>
+          <button type="button" class="chip" data-val="偏美剧 / 网飞自然克制风">🎬 偏美剧 / 网飞自然克制风</button>
+          <button type="button" class="chip" data-val="语速保持当前节奏">⏱️ 语速保持当前节奏</button>
+          <button type="button" class="chip" data-val="语速略加快更紧凑">⚡ 语速略加快更紧凑</button>
+          <button type="button" class="chip" data-val="第1集系统面板画面同步英文重绘">🖥️ 第1集系统面板画面同步英文重绘</button>
+          <button type="button" class="chip" data-val="系统面板仅用英文字幕注释即可">💬 系统面板仅用英文字幕注释即可</button>
+        </div>
+        <textarea id="customNote" class="note-input" placeholder="如有其他修改建议（例如某句台词想改语气、字幕字号调大/调小等），可直接写在这里..."></textarea>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Bottom Summary Bar -->
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="summary-text" id="summaryText">当前已选：加载中...</div>
+      <button class="copy-btn" onclick="copySelection()">📋 一键复制选角结果（发回微信）</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">已复制选角结果！直接粘贴发回微信即可 ✓</div>
+
+  <script>
+    const ROLES = [
+      {
+        id: "lindong",
+        name: "林冬",
+        enName: "Lin Dong · 男主",
+        tag: "全剧核心主角 · 4 选 1",
+        avatar: "assets/img/portrait_lindong.jpg",
+        bio: "极寒末世觉醒系统的男主，性格冷静松弛、带点痞帅与压迫感。",
+        enLine: "\"[sighs] If it's a freezing apocalypse... I'd better dig out some heavy coats. [scoffs] Pathetic.\"",
+        cnLine: "试音台词：既然是极寒末世……待会儿得把厚衣服找出来。呵，怂货。",
+        options: [
+          { code: "A", voiceName: "Liam",   voiceId: "TX3LPaxmHKxFdv7VOQHJ", label: "清爽青年美音", desc: "利落干脆、有少年锋芒，节奏感好（当前第2集样片采用）", isDemo: true,  file: "assets/audio/lindong_A_liam.mp3" },
+          { code: "B", voiceName: "Adam",   voiceId: "pNInz6obpgDQGcFmaJgB", label: "低沉磁性男主", desc: "出海短剧经典霸总/强者音色，低音浑厚、压迫感极强",       isDemo: false, file: "assets/audio/lindong_B_adam.mp3" },
+          { code: "C", voiceName: "Callum", voiceId: "N2lVS1w4EtoT3dr4eOWO", label: "微哑废土硬汉", desc: "略带沙哑颗粒感与痞帅气质，很有末世电影男主氛围",         isDemo: false, file: "assets/audio/lindong_C_callum.mp3" },
+          { code: "D", voiceName: "Will",   voiceId: "bIHbv24MWmeRgasZH58o", label: "松弛玩世不恭", desc: "慵懒松弛自带嘲讽，贴合“开房车到处浪”的轻松爽感",         isDemo: false, file: "assets/audio/lindong_D_will.mp3" }
+        ]
+      },
+      {
+        id: "xiaoyue",
+        name: "小月",
+        enName: "Xiaoyue · 女配",
+        tag: "冲突爆发型女声 · 3 选 1",
+        avatar: "assets/img/portrait_xiaoyue.jpg",
+        bio: "脾气火爆、泼辣犀利的邻居女配，需要兼顾门外怒吼与撒娇告状的情绪切换。",
+        enLine: "\"[furious] Open the door! Explain yourself right now! [upset] Babe, that punk delivery guy just hit on me!\"",
+        cnLine: "试音台词：你给我开门！给我解释清楚！老公，这个死送快递的竟然调戏我！",
+        options: [
+          { code: "A", voiceName: "Jessica", voiceId: "cgSgspJ2msm6clMCkdW9", label: "高能美式辣妹", desc: "爆发力强、语调起伏鲜明，短视频投流非常抓耳（当前样片采用）", isDemo: true,  file: "assets/audio/xiaoyue_A_jessica.mp3" },
+          { code: "B", voiceName: "Laura",   voiceId: "FGY2WhTYpPnrIDTdsKH5", label: "毒舌傲娇抓马", desc: "声线清脆带刺、略带刁蛮抓马感，短剧冲突氛围拉满",         isDemo: false, file: "assets/audio/xiaoyue_B_laura.mp3" },
+          { code: "C", voiceName: "Sarah",   voiceId: "EXAVITQu4vr4xnSDxMaL", label: "清亮干练御姐", desc: "成熟清晰、情绪收放更克制，偏美剧真实对话质感",             isDemo: false, file: "assets/audio/xiaoyue_C_sarah.mp3" }
+        ]
+      },
+      {
+        id: "husband",
+        name: "小月老公",
+        enName: "Neighbor Husband · 男配",
+        tag: "喜剧反差型男声 · 3 选 1",
+        avatar: "assets/img/portrait_husband.jpg",
+        bio: "先装狠放话、一见林冬瞬间秒怂结巴讨好，核心卖点是前后情绪反差。",
+        enLine: "\"[angry] He's got a death wish, huh?! [nervous] Oh, Lin Dong, you're home! Uh—anyway, get some rest!\"",
+        cnLine: "试音台词：这小子找死是吧！……林冬回来了！呃那个啥，早点休息！",
+        options: [
+          { code: "A", voiceName: "Chris",   voiceId: "iP95p4xoKVk53GoZ742B", label: "日常美式反差", desc: "自然接地气，从装狠到慌张过渡丝滑（当前样片采用）", isDemo: true,  file: "assets/audio/husband_A_chris.mp3" },
+          { code: "B", voiceName: "Charlie", voiceId: "IKne3meq5aSn9XLyUdCD", label: "喜剧浮夸风",   desc: "语调跳脱、喜感更浓，怂感反差更突出",               isDemo: false, file: "assets/audio/husband_B_charlie.mp3" },
+          { code: "C", voiceName: "Eric",    voiceId: "cjVigY5qzO86Huf0OWal", label: "老实憨厚型",   desc: "厚实温吞，一本正经装狠时自带反差笑点",             isDemo: false, file: "assets/audio/husband_C_eric.mp3" }
+        ]
+      },
+      {
+        id: "system",
+        name: "逆袭系统 AI",
+        enName: "Divine Choice System · 第1集起常驻",
+        tag: "全息系统精灵 · 3 选 1",
+        avatar: "assets/img/portrait_system.jpg",
+        bio: "每晚 0 点弹出三选一奖励的粉色全息 AI 精灵，贯穿全剧 10 集。",
+        enLine: "\"Divine Choice System activated. Every night at midnight, I will offer you a brand-new reward. Choose wisely, host.\"",
+        cnLine: "试音台词：逆袭系统已激活。本系统每晚0点都会提供新的选择，请宿主谨慎抉择。",
+        options: [
+          { code: "A", voiceName: "Alice",   voiceId: "Xb7hH8MSUJpSbSDYk0k2", label: "英伦高冷科技感", desc: "优雅英音、像高端科幻战甲 AI，高级感与辨识度拉满", isDemo: false, file: "assets/audio/system_A_alice.mp3" },
+          { code: "B", voiceName: "Lily",    voiceId: "pFZP5JQG7iQjIQuC4Bku", label: "优雅神秘女声",   desc: "丝滑细腻带点神秘魅惑感，贴合粉色全息精灵形象",   isDemo: false, file: "assets/audio/system_B_lily.mp3" },
+          { code: "C", voiceName: "Matilda", voiceId: "XrExE9yKIg1WjnnlVkGX", label: "灵动明快助手",   desc: "明朗清晰、节奏轻快，更有系统陪伴互动感",         isDemo: false, file: "assets/audio/system_C_matilda.mp3" }
+        ]
+      }
+    ];
+
+    // Default selections
+    const selections = {
+      lindong: "A",
+      xiaoyue: "A",
+      husband: "A",
+      system: "A"
+    };
+
+    // Single shared audio controller so only 1 clip plays at a time
+    const sharedAudio = new Audio();
+    let currentPlayingKey = null;
+
+    function fmtTime(s) {
+      if (!isFinite(s) || s < 0) return "0:00";
+      const m = Math.floor(s / 60);
+      const sec = Math.floor(s % 60);
+      return `${m}:${sec < 10 ? "0" : ""}${sec}`;
+    }
+
+    function renderRoles() {
+      const container = document.getElementById("rolesContainer");
+      container.innerHTML = "";
+      ROLES.forEach(role => {
+        const card = document.createElement("div");
+        card.className = "role-card";
+        card.innerHTML = `
+          <div class="role-header">
+            <img class="role-avatar" src="${role.avatar}" alt="${role.name}" />
+            <div class="role-meta">
+              <div class="role-name-row">
+                <span class="role-name">${role.name}</span>
+                <span class="role-en">${role.enName}</span>
+                <span class="role-tag">${role.tag}</span>
+              </div>
+              <div class="role-bio">${role.bio}</div>
+              <div class="sample-script">
+                ${role.enLine}
+                <span>${role.cnLine}</span>
+              </div>
+            </div>
+          </div>
+          <div class="voice-grid">
+            ${role.options.map(opt => {
+              const key = `${role.id}_${opt.code}`;
+              const isSel = selections[role.id] === opt.code;
+              return `
+                <div class="voice-card ${isSel ? "selected" : ""}" id="card_${key}">
+                  <div class="voice-top">
+                    <div class="voice-code">
+                      <span class="code-pill">${opt.code}</span>
+                      <span>${opt.label}</span>
+                    </div>
+                    ${opt.isDemo ? `<span class="demo-pill">样片同款</span>` : ""}
+                  </div>
+                  <div class="voice-desc">${opt.desc}</div>
+                  <div class="player-row">
+                    <button type="button" class="play-btn" id="play_${key}" onclick="togglePlay('${role.id}', '${opt.code}', '${opt.file}')">▶</button>
+                    <div class="progress-wrap">
+                      <div class="progress-bar" onclick="seekAudio(event, '${key}')">
+                        <div class="progress-fill" id="fill_${key}"></div>
+                      </div>
+                      <div class="time-row">
+                        <span id="cur_${key}">0:00</span>
+                        <span id="dur_${key}">${opt.voiceName}</span>
+                      </div>
+                    </div>
+                  </div>
+                  <button type="button" class="select-btn" id="sel_${key}" onclick="selectVoice('${role.id}', '${opt.code}')">
+                    ${isSel ? "✓ 已选定此声线" : "选定方案 " + opt.code}
+                  </button>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+        container.appendChild(card);
+      });
+      updateSummary();
+    }
+
+    function resetPlayingUI() {
+      if (!currentPlayingKey) return;
+      const oldCard = document.getElementById(`card_${currentPlayingKey}`);
+      const oldBtn = document.getElementById(`play_${currentPlayingKey}`);
+      if (oldCard) oldCard.classList.remove("playing");
+      if (oldBtn) oldBtn.textContent = "▶";
+    }
+
+    function togglePlay(roleId, code, file) {
+      const key = `${roleId}_${code}`;
+      // Pause demo video if playing
+      const vid = document.getElementById("demoVideo");
+      if (vid && !vid.paused) vid.pause();
+
+      if (currentPlayingKey === key && !sharedAudio.paused) {
+        sharedAudio.pause();
+        resetPlayingUI();
+        return;
+      }
+      resetPlayingUI();
+      if (currentPlayingKey !== key) {
+        sharedAudio.src = file;
+        currentPlayingKey = key;
+      }
+      sharedAudio.play().then(() => {
+        const card = document.getElementById(`card_${key}`);
+        const btn = document.getElementById(`play_${key}`);
+        if (card) card.classList.add("playing");
+        if (btn) btn.textContent = "❚❚";
+      }).catch(() => {});
+    }
+
+    function seekAudio(ev, key) {
+      if (currentPlayingKey !== key || !isFinite(sharedAudio.duration)) return;
+      const rect = ev.currentTarget.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (ev.clientX - rect.left) / rect.width));
+      sharedAudio.currentTime = ratio * sharedAudio.duration;
+    }
+
+    sharedAudio.addEventListener("timeupdate", () => {
+      if (!currentPlayingKey || !isFinite(sharedAudio.duration)) return;
+      const pct = (sharedAudio.currentTime / sharedAudio.duration) * 100;
+      const fill = document.getElementById(`fill_${currentPlayingKey}`);
+      const cur = document.getElementById(`cur_${currentPlayingKey}`);
+      const dur = document.getElementById(`dur_${currentPlayingKey}`);
+      if (fill) fill.style.width = `${pct}%`;
+      if (cur) cur.textContent = fmtTime(sharedAudio.currentTime);
+      if (dur) dur.textContent = fmtTime(sharedAudio.duration);
+    });
+
+    sharedAudio.addEventListener("ended", () => {
+      if (currentPlayingKey) {
+        const fill = document.getElementById(`fill_${currentPlayingKey}`);
+        if (fill) fill.style.width = "0%";
+      }
+      resetPlayingUI();
+      currentPlayingKey = null;
+    });
+
+    function selectVoice(roleId, code) {
+      selections[roleId] = code;
+      const role = ROLES.find(r => r.id === roleId);
+      role.options.forEach(opt => {
+        const key = `${roleId}_${opt.code}`;
+        const card = document.getElementById(`card_${key}`);
+        const btn = document.getElementById(`sel_${key}`);
+        const isSel = opt.code === code;
+        if (card) card.classList.toggle("selected", isSel);
+        if (btn) btn.textContent = isSel ? "✓ 已选定此声线" : `选定方案 ${opt.code}`;
+      });
+      updateSummary();
+    }
+
+    function updateSummary() {
+      const parts = ROLES.map(role => {
+        const code = selections[role.id];
+        const opt = role.options.find(o => o.code === code);
+        return `${role.name}：<strong>方案 ${code} (${opt.label})</strong>`;
+      });
+      document.getElementById("summaryText").innerHTML = "当前已选 ｜ " + parts.join(" &nbsp;·&nbsp; ");
+    }
+
+    // Preference chips toggle
+    document.getElementById("prefChips").addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (!chip) return;
+      chip.classList.toggle("active");
+    });
+
+    // Video CN / EN Synced Switch
+    let currentLang = "en";
+    function switchVideo(lang) {
+      if (lang === currentLang) return;
+      currentLang = lang;
+      const vid = document.getElementById("demoVideo");
+      const wasPlaying = !vid.paused;
+      const t = vid.currentTime || 0;
+      const src = lang === "en" ? "assets/video/ep02_en_demo.mp4" : "assets/video/ep02_cn_orig.mp4";
+      vid.src = src;
+      vid.poster = lang === "en" ? "assets/img/compare_after.jpg" : "assets/img/compare_before.jpg";
+      document.getElementById("btnEn").classList.toggle("active", lang === "en");
+      document.getElementById("btnCn").classList.toggle("active", lang === "cn");
+      document.getElementById("videoTag").textContent = lang === "en"
+        ? "🇺🇸 英文配音成品版 · Ep.02"
+        : "🇨🇳 中文原片（对比）· Ep.02";
+
+      vid.addEventListener("loadedmetadata", function onMeta() {
+        vid.removeEventListener("loadedmetadata", onMeta);
+        if (t > 0 && t < vid.duration) vid.currentTime = t;
+        if (wasPlaying) vid.play().catch(() => {});
+      });
+    }
+
+    // Before/After Compare Slider
+    (function initCompare() {
+      const stage = document.getElementById("compareStage");
+      const afterWrap = document.getElementById("compareAfter");
+      const divider = document.getElementById("compareDivider");
+      const handle = document.getElementById("compareHandle");
+      let dragging = false;
+
+      function setPos(clientX) {
+        const rect = stage.getBoundingClientRect();
+        const pct = Math.max(4, Math.min(96, ((clientX - rect.left) / rect.width) * 100));
+        afterWrap.style.clipPath = `inset(0 0 0 ${pct}%)`;
+        divider.style.left = `${pct}%`;
+        handle.style.left = `${pct}%`;
+      }
+      stage.addEventListener("pointerdown", e => { dragging = true; stage.setPointerCapture(e.pointerId); setPos(e.clientX); });
+      stage.addEventListener("pointermove", e => { if (dragging) setPos(e.clientX); });
+      stage.addEventListener("pointerup", () => { dragging = false; });
+      stage.addEventListener("pointercancel", () => { dragging = false; });
+    })();
+
+    // Copy Selection to Clipboard (with WeChat WebView fallback)
+    function copySelection() {
+      const lines = [
+        "【《凛冬末世：开着房车到处浪》英文配音选角确认】",
+        ""
+      ];
+      ROLES.forEach(role => {
+        const code = selections[role.id];
+        const opt = role.options.find(o => o.code === code);
+        lines.push(`- ${role.name}：方案 ${code}｜${opt.label}（${opt.voiceName} / ${opt.voiceId}）`);
+      });
+
+      const activePrefs = Array.from(document.querySelectorAll("#prefChips .chip.active")).map(c => c.dataset.val);
+      if (activePrefs.length) {
+        lines.push("", `风格偏好：${activePrefs.join("；")}`);
+      }
+      const note = document.getElementById("customNote").value.trim();
+      if (note) {
+        lines.push(`补充说明：${note}`);
+      }
+      const text = lines.join("\n");
+
+      const done = () => {
+        const toast = document.getElementById("toast");
+        toast.classList.add("show");
+        setTimeout(() => toast.classList.remove("show"), 2600);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (_) {}
+      document.body.removeChild(ta);
+      cb();
+    }
+
+    renderRoles();
+  </script>
+</body>
+</html>
